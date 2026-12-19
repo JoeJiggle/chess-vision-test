@@ -1,0 +1,3 @@
+ONNX Runtime Web 1.31.1 (MIT) from Microsoft.
+Corresponding release source: https://github.com/microsoft/onnxruntime/tree/6af1a932e2286d5c58166085d24c68783033edee
+LICENSE and ThirdPartyNotices.txt copied from the exact release commit, trailing horizontal whitespace normalized.
