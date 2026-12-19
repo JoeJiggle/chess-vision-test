@@ -64,8 +64,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 1252,
-      "sha256": "b375f0f2128406524553d183d26d6a26321f7a29e7a3d156faad9fb3e2d34799"
+      "bytes": 1310,
+      "sha256": "22c9a1202261d1827f9d421163cce5449876ac570b4f533a564b4b41c443b22d"
     },
     {
       "path": "manifest.webmanifest",
@@ -188,6 +188,6 @@
       "sha256": "f1d24180bd2b863f304195c5a24e28976b14d4221839788f022ff64e8741d9b6"
     }
   ],
-  "version": "c48eec7bc822c4f4d78530da3b8cdb52b33272abbdb68a60fabc4febfd350cac",
-  "totalBytes": 17774531
+  "version": "720131f5ae971948f29a99f5492c98a5eb1ef798f9fe365fcea682f9668492b4",
+  "totalBytes": 17774589
 }
