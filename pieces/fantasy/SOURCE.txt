@@ -1,0 +1,4 @@
+Fantasy chess figures by Maurizio Monge (MIT).
+Unmodified SVGs from the verified source:
+https://github.com/lichess-org/lila/tree/3780969d3963b849001e09d28c403aa509d0464c/public/piece/fantasy
+See LICENSE.txt and ml/assets/pieces.lock.json.

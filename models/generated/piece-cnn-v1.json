@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "piece-cnn-v1",
+  "kind": "trained-piece-classifier",
+  "architecture": "PieceCNN-32-48-80-128",
+  "parameters": 143661,
+  "model": "piece-cnn-v1.onnx",
+  "sha256": "6a15793fd4a319a6471e4910bfba612c6d0a3d9de45f9c73c7613d05713ac028",
+  "modelBytes": 579839,
+  "classes": [
+    "empty",
+    "white_pawn",
+    "white_knight",
+    "white_bishop",
+    "white_rook",
+    "white_queen",
+    "white_king",
+    "black_pawn",
+    "black_knight",
+    "black_bishop",
+    "black_rook",
+    "black_queen",
+    "black_king"
+  ],
+  "input": {
+    "name": "fields",
+    "shape": [
+      -1,
+      3,
+      64,
+      64
+    ],
+    "dtype": "float32",
+    "layout": "NCHW",
+    "color": "RGB",
+    "normalization": "uint8/255"
+  },
+  "output": {
+    "name": "logits",
+    "shape": [
+      -1,
+      13
+    ],
+    "dtype": "float32"
+  },
+  "temperature": 0.9528293149891206,
+  "training": {
+    "seed": 3162026,
+    "batchSize": 512,
+    "lr": 0.001,
+    "weightDecay": 0.0001,
+    "classWeightPower": 0.5,
+    "amp": "bf16",
+    "device": "cuda",
+    "gpuCache": true,
+    "patience": 7,
+    "datasetId": "86599641e0c7ec019681216856091b77374e3d9f16eaaaf58d40a5402dd56670",
+    "model": "PieceCNN-32-48-80-128",
+    "selectedEpoch": 15,
+    "checkpointSha256": "a268db49949a6898795da58f3fc4af5b60f46341e23d6fb32acc94cd18325a09"
+  },
+  "evaluation": {
+    "reportSha256": "29853b95b9effa5ce36c945d25f9cca04cf760a858c223c9c37e3eb780be5049",
+    "evaluationDatasetId": "9d2d32eb779bf44de61f8a5a360b0eeb4974b4ec2e5fd37939014cbfc1dc5c4b",
+    "validationAccuracy": 0.99846875
+  },
+  "license": {
+    "status": "reviewed-for-public-device-test",
+    "assetLock": "ml/assets/pieces.lock.json",
+    "trainingSources": "../TRAINING_SOURCES.txt"
+  },
+  "parity": {
+    "boards": 32,
+    "fields": 2048,
+    "argmaxMatches": 2048,
+    "maxAbsoluteError": 0.000019073486328125,
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "torchAccuracy": 0.9970703125,
+    "onnxAccuracy": 0.9970703125,
+    "torchBoardAccuracy": 0.9375,
+    "onnxBoardAccuracy": 0.9375,
+    "onnxCpuMedianMs64": 7.7852999966125935,
+    "dynamicBatches": [
+      1,
+      8,
+      64
+    ]
+  },
+  "riskCalibration": {
+    "fieldScore": "margin",
+    "fieldThreshold": 0.0020017633241837807,
+    "boardThreshold": 0.4490470907419856
+  },
+  "riskReportSha256": "7858ac8190d1359f5e3a6487fd05358e7f74b5cd4226ff0c45e12315d68505bd"
+}

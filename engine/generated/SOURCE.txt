@@ -3,6 +3,9 @@ Stockfish contributors; WebAssembly port by Nathan Rugg and Chess.com.
 Unmodified package artifacts; the selected NNUE network is bundled in the WASM.
 Embedded NNUE: nn-61e7af4bb97d by Chris Bao (sscg13), as credited in the engine script.
 Network: https://tests.stockfishchess.org/api/nn/nn-61e7af4bb97d.nnue
+Network SHA-256: 61e7af4bb97d51eeeb25d322916f86513b5cd3a827ce189c98c6e31946f99e5b
 Corresponding source and build instructions: https://github.com/nmrugg/stockfish.js/tree/6ab3d63f7fe06d609b113f1caff2eac039542843
+Exact source archive: https://codeload.github.com/nmrugg/stockfish.js/tar.gz/6ab3d63f7fe06d609b113f1caff2eac039542843
+Verified source archive SHA-256: 5ac4c607e2e16db3e1a09f1b68c08c5f1f8e9bf0e5ab5a02824bd6d8d947a419
 Release: https://github.com/nmrugg/stockfish.js/releases/tag/v19.0.2
 See Copying.txt for the license.
