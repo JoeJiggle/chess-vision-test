@@ -3,9 +3,9 @@
   "workerSha256": "431368f1a7ec132e126b57198afddb11e845a11d1d527c133f8873c016c5b9c4",
   "assets": [
     {
-      "path": "assets/index-CsDgxR7W.js",
+      "path": "assets/index-T4IpwBT-.js",
       "bytes": 487687,
-      "sha256": "65b1928b2b745c099e7d54439bc4d2a880e367f1fb1b341141460607f0845029"
+      "sha256": "1430e8333283f473747d3cbee3bb78b7eaec01e324295373da7f2067b62300b3"
     },
     {
       "path": "assets/index-txMfbyVx.css",
@@ -23,9 +23,9 @@
       "sha256": "4f43d73b2b2e92c61f7ef5b326fe4668859855d4e10535f12fe9597f67dea469"
     },
     {
-      "path": "assets/vision.worker-DlAguv8F.js",
-      "bytes": 17149,
-      "sha256": "34894fa03be2fdf789f62fb307c965f51db025ee049a20200383636109c34a75"
+      "path": "assets/vision.worker-CYhG6E8O.js",
+      "bytes": 17308,
+      "sha256": "c39e78ef5fbfdc8f532ec3093a4dcc860b16ccbafa315d60cd1a8af0bf903e7b"
     },
     {
       "path": "engine/generated/Copying.txt",
@@ -75,7 +75,7 @@
     {
       "path": "index.html",
       "bytes": 1335,
-      "sha256": "29115237aa5494b5e7e9845fc10aca547ea3125082b7e63b07ffd5cc469a3e25"
+      "sha256": "965cf0ac6ae4f5c90f000c3b697e0509ad5eca28da950a82a428e060eccad31b"
     },
     {
       "path": "manifest.webmanifest",
@@ -308,6 +308,6 @@
       "sha256": "769a4c9a7b03cba7bf22229154c1208087035a533347364e6d9a4d47cad2dbed"
     }
   ],
-  "version": "90407b67207b615c929e44c3b3d3a0bd9e874d639fbc3d6b5fc22430459712df",
-  "totalBytes": 30956167
+  "version": "e28308a25da6b8994af70e4a9538a70d16afb6fa367df8415173fd0ddc62f50b",
+  "totalBytes": 30956326
 }
