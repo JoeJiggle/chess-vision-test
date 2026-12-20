@@ -4,4 +4,4 @@ OpenCV project source: https://github.com/opencv/opencv/tree/5.0.0
 Embedded component and toolchain notices: ../THIRD_PARTY.txt.
 Chess Vision M9 extracts the exact embedded WASM bytes from the verified single-file build and modifies only the loader to fetch and hash-verify the local binary.
 Extracted WASM SHA-256: 769a4c9a7b03cba7bf22229154c1208087035a533347364e6d9a4d47cad2dbed
-The trained M7 classifier has separate training-source notices in models/TRAINING_SOURCES.txt.
+The trained piece classifier has separate training-source notices in models/TRAINING_SOURCES.txt.

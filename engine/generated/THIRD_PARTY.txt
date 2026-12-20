@@ -5,7 +5,7 @@ Chessnut pieces: see ../../pieces/chessnut/SOURCE.txt and LICENSE.txt.
 Fantasy pieces (Maurizio Monge, MIT): see ../../pieces/fantasy/SOURCE.txt and LICENSE.txt.
 ONNX Runtime Web and ONNX Runtime Common 1.31.1: see ../../ort/licenses/SOURCE.txt, LICENSE and ThirdPartyNotices.txt.
 OpenCV.js: see ../../vision/generated/SOURCE.txt and LICENSE, and ../../vision/THIRD_PARTY.txt for embedded components and toolchain notices.
-M7 PieceCNN: see ../../models/TRAINING_SOURCES.txt for training-source attribution.
+Trained piece classifier: see ../../models/TRAINING_SOURCES.txt for training-source attribution.
 guid-typescript 1.0.9: ISC per npm package metadata, author nicolas, https://www.npmjs.com/package/guid-typescript/v/1.0.9.
 
 ----------------------------------------
