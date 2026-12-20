@@ -1,8 +1,9 @@
 Chess Vision — PieceCNN v1 and OccupancyCNN model provenance and training-source notices
 
-Current device-test OccupancyCNN SHA-256: 0a2c0505c08aafe9a6f3caf53077edd2798708ae91634d8cea058a909dc71fdc
+Current device-test camera OccupancyCNN SHA-256: a11463cbeb110196b2604e1d1ec2327b489825b8c4d615f86fa8b3eb98d97a9a
+Prior device-test OccupancyCNN SHA-256: 0a2c0505c08aafe9a6f3caf53077edd2798708ae91634d8cea058a909dc71fdc
 Prior M7 PieceCNN SHA-256: 6a15793fd4a319a6471e4910bfba612c6d0a3d9de45f9c73c7613d05713ac028
-Both models have 143,661 learned parameters and return 13 class logits. Both were trained locally from scratch on the same 8,000 synthetic boards and selected on 1,000 separate validation boards. The current model uses an occupancy decision and conditional piece classifier. Training continued to epoch 36 with selection at epoch 33. Additional procedural grain and RGB interference were applied during training. No private user images or weights from external models were used.
+The three models have 143,661 learned parameters and return 13 class logits. They were trained locally from scratch on the same 8,000 synthetic boards and selected on 1,000 separate validation boards. The current model uses an occupancy decision and conditional piece classifier. Training continued to epoch 36 with selection at epoch 31. Procedural grain, RGB interference and stronger exposure and color variations were applied during training. No private user images or weights from external models were used.
 The ONNX graph contains numerical model parameters and returns class logits. The original source graphics, synthetic images, and private images are not distributed with the model.
 Source assets were rendered and composited into synthetic boards with local style and optical variation. The original source licenses and author attributions below identify the assets used. The four holdout designs were excluded from weight training and selection.
 

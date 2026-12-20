@@ -5,7 +5,7 @@
   "architecture": "OccupancyCNN-32-48-80-128",
   "parameters": 143661,
   "model": "piece-cnn-v1.onnx",
-  "sha256": "0a2c0505c08aafe9a6f3caf53077edd2798708ae91634d8cea058a909dc71fdc",
+  "sha256": "a11463cbeb110196b2604e1d1ec2327b489825b8c4d615f86fa8b3eb98d97a9a",
   "modelBytes": 580930,
   "classes": [
     "empty",
@@ -43,7 +43,7 @@
     ],
     "dtype": "float32"
   },
-  "temperature": 1.1419554787296469,
+  "temperature": 1.1099068756643145,
   "training": {
     "seed": 3162026,
     "batchSize": 512,
@@ -57,13 +57,14 @@
     "datasetId": "86599641e0c7ec019681216856091b77374e3d9f16eaaaf58d40a5402dd56670",
     "model": "OccupancyCNN-32-48-80-128",
     "screenTexture": "grain-rgb-v1",
-    "selectedEpoch": 33,
-    "checkpointSha256": "99644a1ce6c1dcd6a2cbf80d9d12498dfa6aa0a1ffdc59f09d9122c21bfefd7f"
+    "cameraVariation": "exposure-color-v1",
+    "selectedEpoch": 31,
+    "checkpointSha256": "cb6844274911c7f9ef86e431903ed6fe1e85535ff1773c0b7baedad79a9297bd"
   },
   "evaluation": {
-    "reportSha256": "715e00002587f7498676c2db9c216beb849798160325775620c88f413639ee8b",
+    "reportSha256": "8a149f8d1dc5074072563a53b9e73780af52bc01ca88aa18b067ca602fff3cab",
     "evaluationDatasetId": "9d2d32eb779bf44de61f8a5a360b0eeb4974b4ec2e5fd37939014cbfc1dc5c4b",
-    "validationAccuracy": 0.9986875
+    "validationAccuracy": 0.998671875
   },
   "license": {
     "status": "reviewed-for-public-device-test",
@@ -74,14 +75,14 @@
     "boards": 32,
     "fields": 2048,
     "argmaxMatches": 2048,
-    "maxAbsoluteError": 0.0000553131103515625,
+    "maxAbsoluteError": 0.0000820159912109375,
     "atol": 0.0001,
     "rtol": 0.0001,
-    "torchAccuracy": 0.99755859375,
-    "onnxAccuracy": 0.99755859375,
-    "torchBoardAccuracy": 0.9375,
-    "onnxBoardAccuracy": 0.9375,
-    "onnxCpuMedianMs64": 7.846299995435402,
+    "torchAccuracy": 0.994140625,
+    "onnxAccuracy": 0.994140625,
+    "torchBoardAccuracy": 0.90625,
+    "onnxBoardAccuracy": 0.90625,
+    "onnxCpuMedianMs64": 7.9298999917227775,
     "dynamicBatches": [
       1,
       8,
@@ -89,9 +90,9 @@
     ]
   },
   "riskCalibration": {
-    "fieldScore": "margin",
-    "fieldThreshold": 0.0017160653923060654,
-    "boardThreshold": 0.5811606647970408
+    "fieldScore": "confidence",
+    "fieldThreshold": 0.0005619700088177471,
+    "boardThreshold": 0.27502481590452416
   },
-  "riskReportSha256": "89ef9cdfec7a1f27f131e9dd8f10b13cf6311166ab9ac60ac203213c9f5226e5"
+  "riskReportSha256": "38533b533cfd88a18067985178e326bd4e0314e69fca4e447ade3760b49f0f91"
 }

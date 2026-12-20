@@ -3,9 +3,9 @@
   "workerSha256": "431368f1a7ec132e126b57198afddb11e845a11d1d527c133f8873c016c5b9c4",
   "assets": [
     {
-      "path": "assets/index-CYoZkANk.js",
+      "path": "assets/index-CuRcE7tX.js",
       "bytes": 479321,
-      "sha256": "d541f68a6e1d289045893e78daecf91d4b566f9ea70d7607bbfe119837637cc4"
+      "sha256": "e0344ec58a3ba23cad2a8c764a0bd003f27d3b08216b6799c6b143648ba7f3a4"
     },
     {
       "path": "assets/index-txMfbyVx.css",
@@ -23,9 +23,9 @@
       "sha256": "4f43d73b2b2e92c61f7ef5b326fe4668859855d4e10535f12fe9597f67dea469"
     },
     {
-      "path": "assets/vision.worker-CGQOoMaU.js",
-      "bytes": 14216,
-      "sha256": "d6a45fae55033c8f399d9f570cdf90f1e6226604b32db9432f6b44c9ac22c73c"
+      "path": "assets/vision.worker-DlAguv8F.js",
+      "bytes": 17149,
+      "sha256": "34894fa03be2fdf789f62fb307c965f51db025ee049a20200383636109c34a75"
     },
     {
       "path": "engine/generated/Copying.txt",
@@ -75,7 +75,7 @@
     {
       "path": "index.html",
       "bytes": 1335,
-      "sha256": "36c37eaaad6e792bf8759f7011f01bb136f166e6da51c9c01196c71bd68a361b"
+      "sha256": "d1f2e75791e51632d412fc8cedea8212f2365196161c042691627f1722b980bd"
     },
     {
       "path": "manifest.webmanifest",
@@ -84,18 +84,18 @@
     },
     {
       "path": "models/TRAINING_SOURCES.txt",
-      "bytes": 127754,
-      "sha256": "ae509d13c4ab16f45efe83c77cd9e346615c3c0fecc9e474b72d65b90004aca7"
+      "bytes": 127900,
+      "sha256": "d2174e653875c3441ea21875ece4d31b526d2372f0446a3c9b382174b68aff98"
     },
     {
       "path": "models/generated/piece-cnn-v1.json",
-      "bytes": 2442,
-      "sha256": "4b6f123246c01adb509bc6311d1318f9b6999a791bb16c0e16febf3a2859b618"
+      "bytes": 2492,
+      "sha256": "edd8b8f83974d9cde72fff691bcf5b7e63af92d9626ad1d7505d85cc0f8a49db"
     },
     {
       "path": "models/generated/piece-cnn-v1.onnx",
       "bytes": 580930,
-      "sha256": "0a2c0505c08aafe9a6f3caf53077edd2798708ae91634d8cea058a909dc71fdc"
+      "sha256": "a11463cbeb110196b2604e1d1ec2327b489825b8c4d615f86fa8b3eb98d97a9a"
     },
     {
       "path": "models/m2-fixture-v1.json",
@@ -308,6 +308,6 @@
       "sha256": "769a4c9a7b03cba7bf22229154c1208087035a533347364e6d9a4d47cad2dbed"
     }
   ],
-  "version": "11ce0f63a23e5b49aa3ea43330c7f43e31f0cd382355ef49af2a73b530eea1c0",
-  "totalBytes": 30944672
+  "version": "f48e904301f3afeb65c49001043018196421092d4c3aae8ae0f1c617c6592944",
+  "totalBytes": 30947801
 }
