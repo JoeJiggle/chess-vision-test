@@ -3,14 +3,14 @@
   "workerSha256": "431368f1a7ec132e126b57198afddb11e845a11d1d527c133f8873c016c5b9c4",
   "assets": [
     {
-      "path": "assets/index-B7JfM4H7.css",
-      "bytes": 26336,
-      "sha256": "02927aa6fb7880e5a6ba94334030da979b8a73c2908a47ed45d72c8dd287098f"
+      "path": "assets/index-BtTGkQfq.js",
+      "bytes": 472403,
+      "sha256": "9f0a37d2eaf3e13d34b869e2d237da98ee1638b86940052a64cfe3d3f0131b8d"
     },
     {
-      "path": "assets/index-CAceT_sA.js",
-      "bytes": 498892,
-      "sha256": "4dc5d8f45941f75195b636dcfe15705b82ea0e9a6789a6cf79e2a7a77f347e7f"
+      "path": "assets/index-DmYXP4-w.css",
+      "bytes": 26645,
+      "sha256": "4024788292193e908fd29c6e5b3e56c01a66f3670730667eb6fe76c24a957c2e"
     },
     {
       "path": "assets/piece-inference.worker-CKRhvk38.js",
@@ -75,7 +75,7 @@
     {
       "path": "index.html",
       "bytes": 1335,
-      "sha256": "1aadd6787402117f95fedc468fd232ad1c304a5b1fb1eed77d36fbe11cd77e91"
+      "sha256": "d963aa54d19e509ff6b36d24f3315a5881604cab41eea0545814a221c3379289"
     },
     {
       "path": "manifest.webmanifest",
@@ -308,6 +308,6 @@
       "sha256": "769a4c9a7b03cba7bf22229154c1208087035a533347364e6d9a4d47cad2dbed"
     }
   ],
-  "version": "4b523e45c2a7465a9ce9168f5d49485b4f8ac4e37c626efec4cb330eb4440165",
-  "totalBytes": 30970241
+  "version": "865601ddc35addb2e97bb35b38da4059e7cd78128fcb010da5122f68b678b4dc",
+  "totalBytes": 30944061
 }
