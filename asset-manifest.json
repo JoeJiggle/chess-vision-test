@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "workerSha256": "431368f1a7ec132e126b57198afddb11e845a11d1d527c133f8873c016c5b9c4",
+  "workerSha256": "e8d1effc3dde75e36d9c2fbbccb0de99d114ee17a8184f28621a3dfc544b10d9",
   "assets": [
     {
-      "path": "assets/index-BtTGkQfq.js",
-      "bytes": 472403,
-      "sha256": "9f0a37d2eaf3e13d34b869e2d237da98ee1638b86940052a64cfe3d3f0131b8d"
+      "path": "assets/index-D8rGK-EM.css",
+      "bytes": 27279,
+      "sha256": "528a2b9f762dec04cfa5253b2fbcac08e6a744c68c6c45b14343dcc3764abcb8"
     },
     {
-      "path": "assets/index-DmYXP4-w.css",
-      "bytes": 26645,
-      "sha256": "4024788292193e908fd29c6e5b3e56c01a66f3670730667eb6fe76c24a957c2e"
+      "path": "assets/index-D_52joD-.js",
+      "bytes": 490740,
+      "sha256": "1a5ccc9ddac160086154724de1cbcc6a542857f915e4dcbe6d5e476f0acc10ae"
     },
     {
       "path": "assets/piece-inference.worker-CKRhvk38.js",
@@ -23,9 +23,9 @@
       "sha256": "4f43d73b2b2e92c61f7ef5b326fe4668859855d4e10535f12fe9597f67dea469"
     },
     {
-      "path": "assets/vision.worker-CoDlbK34.js",
-      "bytes": 17489,
-      "sha256": "74b6978f91d18e463abc0912992345514094a5c5a5ee440581c5548c85c5e327"
+      "path": "assets/vision.worker-B-NgpgcQ.js",
+      "bytes": 19828,
+      "sha256": "ca0097c0d6d75a58a4e9eddd459e15f648bf40fd27567c0f2bd84f39fc502df1"
     },
     {
       "path": "engine/generated/Copying.txt",
@@ -54,28 +54,28 @@
     },
     {
       "path": "icons/icon-180.png",
-      "bytes": 4547,
-      "sha256": "d2bc0c4a1098cd0f56ea081ef7a687df6b7d777178f389d2226e1a0f3eee4225"
+      "bytes": 6543,
+      "sha256": "f1994dcdf87504f3ec6abf24ac329bf323ab42c12cae150385dfcfead11b1046"
     },
     {
       "path": "icons/icon-192.png",
-      "bytes": 4912,
-      "sha256": "a5c1cad2d076ef18c51d2398ff411727a43bc3d640a0e3694be4b42c329bbf37"
+      "bytes": 6996,
+      "sha256": "af34528c58df38f49da2d5706d51bd246d054e65c3f8a95f18c3a5dd7505b5de"
     },
     {
       "path": "icons/icon-512.png",
-      "bytes": 12704,
-      "sha256": "04e8af8db23246c1de58f062370743603091f6259bdc5aef07a9431bd9355502"
+      "bytes": 15563,
+      "sha256": "8b6f6b0c0d897abb38a6c725936abcdba7db5bb775391b4457484c4d07e0e117"
     },
     {
       "path": "icons/icon-maskable-512.png",
-      "bytes": 12780,
-      "sha256": "231c288daf841a03d001f45b6b1bf62d6d529884e759d706f1cd0868e87624d5"
+      "bytes": 13376,
+      "sha256": "522631f64ce2256371041220c0e386418a59fedf9c36fe647b622aa33086a05e"
     },
     {
       "path": "index.html",
       "bytes": 1335,
-      "sha256": "d963aa54d19e509ff6b36d24f3315a5881604cab41eea0545814a221c3379289"
+      "sha256": "1f97bcc34958ed696bcec2fbe2eb623a625106df19be38d532bdd56d014d08c3"
     },
     {
       "path": "manifest.webmanifest",
@@ -308,6 +308,6 @@
       "sha256": "769a4c9a7b03cba7bf22229154c1208087035a533347364e6d9a4d47cad2dbed"
     }
   ],
-  "version": "865601ddc35addb2e97bb35b38da4059e7cd78128fcb010da5122f68b678b4dc",
-  "totalBytes": 30944061
+  "version": "e857f83833a9dfbe30df06bd34eb7ecf106cf9a95f6579fef61620067b92c61b",
+  "totalBytes": 30972906
 }
