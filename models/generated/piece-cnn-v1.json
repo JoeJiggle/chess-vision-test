@@ -5,7 +5,7 @@
   "architecture": "CompactCNN-24-32-48-48-64-80",
   "parameters": 119329,
   "model": "piece-cnn-v1.onnx",
-  "sha256": "c64bc0f7e934e9cfde1dcc0c0195c005b44d460c5243dd23fe4230b5051e732c",
+  "sha256": "8f929caca4db8267c3d983738e25486ceee4c8020616b5eee1a996a913bb3b14",
   "modelBytes": 486214,
   "classes": [
     "empty",
@@ -44,59 +44,179 @@
     "dtype": "float32"
   },
   "temperature": 1.1113280506376273,
-  "training": {
-    "seed": 3162026,
-    "batchSize": 512,
-    "lr": 0.001,
-    "weightDecay": 0.0001,
-    "classWeightPower": 0.25,
-    "amp": "bf16",
-    "device": "cuda",
-    "gpuCache": true,
-    "patience": 10,
-    "datasetId": "86599641e0c7ec019681216856091b77374e3d9f16eaaaf58d40a5402dd56670",
-    "model": "CompactCNN-24-32-48-48-64-80",
-    "symbolFraction": 0.18,
-    "symbolVersion": "geometry-v1",
-    "screenTexture": "grain-rgb-v1",
-    "overlay": "badges-arrow-shift-v1",
-    "screenCapture": "bands-glare-blur-v1",
-    "cameraVariation": "exposure-color-v1",
-    "selectedEpoch": 27,
-    "checkpointSha256": "16c3084ffba243b4a02baf9e3e0c38086b1f5cefe8e3298a47023ed50ce9aef8"
-  },
-  "evaluation": {
-    "reportSha256": "e7ff3b9fe79ef0e9808569df0910e279b2aed2b70bf57a7519d87fa332dacf32",
-    "evaluationDatasetId": "86599641e0c7ec019681216856091b77374e3d9f16eaaaf58d40a5402dd56670",
-    "validationAccuracy": 0.99909375
-  },
-  "license": {
-    "status": "reviewed-for-public-device-test",
-    "assetLock": "ml/assets/pieces.lock.json",
-    "trainingSources": "../TRAINING_SOURCES.txt"
-  },
-  "parity": {
-    "boards": 32,
-    "fields": 2048,
-    "argmaxMatches": 2048,
-    "maxAbsoluteError": 0.00009918212890625,
-    "atol": 0.0001,
-    "rtol": 0.0001,
-    "torchAccuracy": 0.99755859375,
-    "onnxAccuracy": 0.99755859375,
-    "torchBoardAccuracy": 0.9375,
-    "onnxBoardAccuracy": 0.9375,
-    "onnxCpuMedianMs64": 8.288700000775862,
-    "dynamicBatches": [
-      1,
-      8,
-      64
-    ]
-  },
   "riskCalibration": {
     "fieldScore": "margin",
     "fieldThreshold": 0.0014826094837385728,
     "boardThreshold": 0.3510286790589545
   },
-  "riskReportSha256": "24c4dfcaa82970260a84964ca6779aaa22955bcf34740a46eb3ea6cd60bc3e31"
+  "baseModel": {
+    "training": {
+      "seed": 3162026,
+      "batchSize": 512,
+      "lr": 0.001,
+      "weightDecay": 0.0001,
+      "classWeightPower": 0.25,
+      "amp": "bf16",
+      "device": "cuda",
+      "gpuCache": true,
+      "patience": 10,
+      "datasetId": "86599641e0c7ec019681216856091b77374e3d9f16eaaaf58d40a5402dd56670",
+      "model": "CompactCNN-24-32-48-48-64-80",
+      "symbolFraction": 0.18,
+      "symbolVersion": "geometry-v1",
+      "screenTexture": "grain-rgb-v1",
+      "overlay": "badges-arrow-shift-v1",
+      "screenCapture": "bands-glare-blur-v1",
+      "cameraVariation": "exposure-color-v1",
+      "selectedEpoch": 27,
+      "checkpointSha256": "16c3084ffba243b4a02baf9e3e0c38086b1f5cefe8e3298a47023ed50ce9aef8"
+    },
+    "evaluation": {
+      "reportSha256": "e7ff3b9fe79ef0e9808569df0910e279b2aed2b70bf57a7519d87fa332dacf32",
+      "evaluationDatasetId": "86599641e0c7ec019681216856091b77374e3d9f16eaaaf58d40a5402dd56670",
+      "validationAccuracy": 0.99909375
+    },
+    "parity": {
+      "boards": 32,
+      "fields": 2048,
+      "argmaxMatches": 2048,
+      "maxAbsoluteError": 9.918212890625e-05,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "torchAccuracy": 0.99755859375,
+      "onnxAccuracy": 0.99755859375,
+      "torchBoardAccuracy": 0.9375,
+      "onnxBoardAccuracy": 0.9375,
+      "onnxCpuMedianMs64": 8.288700000775862,
+      "dynamicBatches": [
+        1,
+        8,
+        64
+      ]
+    },
+    "riskReportSha256": "24c4dfcaa82970260a84964ca6779aaa22955bcf34740a46eb3ea6cd60bc3e31",
+    "license": {
+      "status": "reviewed-for-public-device-test",
+      "assetLock": "ml/assets/pieces.lock.json",
+      "trainingSources": "../TRAINING_SOURCES.txt"
+    },
+    "sha256": "c64bc0f7e934e9cfde1dcc0c0195c005b44d460c5243dd23fe4230b5051e732c"
+  },
+  "training": {
+    "device": "cpu",
+    "method": "PyTorch AdamW transfer learning",
+    "seed": 7401,
+    "batchSize": 192,
+    "datasetId": "cccc045a45be77b04616a91ebd825f82ae77ed88f243843fbbb4206f70926328",
+    "selectedEpoch": 12,
+    "checkpointSha256": "767acfe1fa6fccb1875cffcc163879d720050ad4c51f40b5ea45e783ca212e7a"
+  },
+  "evaluation": {
+    "evaluationDatasetId": "42cc7cfb56ddb4504ccd21898b88d7ab56b2a0d41a7ef5c79d3779e0fb7ca555",
+    "validationAccuracy": 0.982177734375
+  },
+  "parity": {
+    "max_abs_error": 4.76837158203125e-05,
+    "matches": 73,
+    "total": 73,
+    "batch_sizes": [
+      1,
+      8,
+      64
+    ]
+  },
+  "license": {
+    "trainingSources": "../TRAINING_SOURCES.txt"
+  },
+  "fineTuning": {
+    "piece-cnn-v1": {
+      "sha256": "8f929caca4db8267c3d983738e25486ceee4c8020616b5eee1a996a913bb3b14",
+      "baseSha256": "c64bc0f7e934e9cfde1dcc0c0195c005b44d460c5243dd23fe4230b5051e732c",
+      "trainId": "cccc045a45be77b04616a91ebd825f82ae77ed88f243843fbbb4206f70926328",
+      "validationId": "42cc7cfb56ddb4504ccd21898b88d7ab56b2a0d41a7ef5c79d3779e0fb7ca555",
+      "checkpointSha256": "767acfe1fa6fccb1875cffcc163879d720050ad4c51f40b5ea45e783ca212e7a",
+      "validationAccuracy": 0.982177734375,
+      "selectedEpoch": 12,
+      "epochs": 14,
+      "parity": {
+        "max_abs_error": 4.76837158203125e-05,
+        "matches": 73,
+        "total": 73,
+        "batch_sizes": [
+          1,
+          8,
+          64
+        ]
+      },
+      "initialCheckpointSha256": "0f9996bae07305728cd7d829e5e4a1bccdbf13aa9c6168fb33fb7d2e94aecb8b"
+    },
+    "verifier": {
+      "sha256": "27294af969ce7a17edd3ab5bb8aa7eec76cb2fb21f1f693587f6a09a3951ef2f",
+      "baseSha256": "a11463cbeb110196b2604e1d1ec2327b489825b8c4d615f86fa8b3eb98d97a9a",
+      "trainId": "cccc045a45be77b04616a91ebd825f82ae77ed88f243843fbbb4206f70926328",
+      "validationId": "42cc7cfb56ddb4504ccd21898b88d7ab56b2a0d41a7ef5c79d3779e0fb7ca555",
+      "checkpointSha256": "c3d68803eadd4fadc701fee90e7b4dae43c8496338573b8f4fe8df1c772ded5c",
+      "validationAccuracy": 0.967041015625,
+      "selectedEpoch": 14,
+      "epochs": 14,
+      "parity": {
+        "max_abs_error": 4.100799560546875e-05,
+        "matches": 73,
+        "total": 73,
+        "batch_sizes": [
+          1,
+          8,
+          64
+        ]
+      },
+      "initialCheckpointSha256": "7034fcf6bb873261f66a5e11c22999f015429c75c698098a323ea9fe3c1b305b"
+    },
+    "coordinates": {
+      "sha256": "64631a230af68c1fce4048ffda4e5090a93e7a3a97ddbec955c6621ac407217d",
+      "baseSha256": "ea5d39efaa03e95babbf96a99726742688fb91376e05c27a4f084dc8568581c0",
+      "trainId": "a6cd13aadd6dafbc7d6b54e1852c86c8b995e74a469ba0a8b597d0650fbf3116",
+      "validationId": "1d3e0afd2b1f43910751c7d568700bcef5da01ff6b5439284bcb871f34ae8750",
+      "checkpointSha256": "c6604131ef3b70e44b479fae3115289c0a6a2005287c846bac878b69f12892ab",
+      "validationAccuracy": 0.9674479365348816,
+      "selectedEpoch": 14,
+      "epochs": 18,
+      "parity": {
+        "max_abs_error": 5.960464477539062e-07,
+        "matches": 32,
+        "total": 32,
+        "batch_sizes": [
+          32
+        ]
+      }
+    }
+  },
+  "calibrationNote": "Fused entropy threshold calibrated on validation crops. Other thresholds and temperatures inherited from P0.",
+  "fusionCalibration": {
+    "weights": {
+      "piece-cnn-v1": "8f929caca4db8267c3d983738e25486ceee4c8020616b5eee1a996a913bb3b14",
+      "verifier": "27294af969ce7a17edd3ab5bb8aa7eec76cb2fb21f1f693587f6a09a3951ef2f",
+      "coordinates": "64631a230af68c1fce4048ffda4e5090a93e7a3a97ddbec955c6621ac407217d"
+    },
+    "threshold": 0.05,
+    "validation": [
+      {
+        "sha256": "200745076bde23dbd8fb825fa9bb5d18347873a13a737c1838598ba427f72d7c",
+        "samples": 4096,
+        "errors": 4,
+        "before": 943,
+        "after": 166,
+        "missedBefore": 0,
+        "missedAfter": 0
+      },
+      {
+        "sha256": "42cc7cfb56ddb4504ccd21898b88d7ab56b2a0d41a7ef5c79d3779e0fb7ca555",
+        "samples": 4096,
+        "errors": 68,
+        "before": 1679,
+        "after": 712,
+        "missedBefore": 0,
+        "missedAfter": 0
+      }
+    ]
+  }
 }

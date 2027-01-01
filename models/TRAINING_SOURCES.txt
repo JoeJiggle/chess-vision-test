@@ -1,3 +1,21 @@
+Chess Vision — CPU fine-tuning of the following P0 weights
+
+piece-cnn-v1 SHA-256 8f929caca4db8267c3d983738e25486ceee4c8020616b5eee1a996a913bb3b14
+verifier SHA-256 27294af969ce7a17edd3ab5bb8aa7eec76cb2fb21f1f693587f6a09a3951ef2f
+coordinates SHA-256 64631a230af68c1fce4048ffda4e5090a93e7a3a97ddbec955c6621ac407217d
+
+Only synthetic crops were used for this adaptation. Sources include the chessnut
+and fantasy SVG sets credited below, Unicode symbols from DejaVu Sans and
+DejaVu Sans Mono (Bitstream Vera license with public domain additions),
+and coordinate text from DejaVu Sans and Liberation Sans/Serif (SIL OFL 1.1).
+Additional browser-rendered glyphs use Debian default font fallback, including
+Noto Sans Symbols 2 and Noto Color Emoji (Google, SIL OFL 1.1).
+See https://github.com/googlefonts/noto-emoji/blob/main/fonts/LICENSE
+and https://github.com/notofonts/symbols/blob/main/OFL.txt.
+See https://dejavu-fonts.github.io/License.html and the distribution copyright
+file for fonts-liberation. No font files are embedded in these weights.
+The remaining notices describe the original models before this adaptation.
+
 Chess Vision — PieceCNN v1, OccupancyCNN and CompactCNN model provenance and training-source notices
 
 Coordinate reader SHA-256: ea5d39efaa03e95babbf96a99726742688fb91376e05c27a4f084dc8568581c0
